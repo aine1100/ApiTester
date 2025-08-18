@@ -61,7 +61,7 @@
 
 ```bash
 # 1. Download
-curl -O https://raw.githubusercontent.com/yourusername/apitool/main/apitool.sh
+curl -O https://raw.githubusercontent.com/aine1100/ApiTester/main/apitool.sh
 
 # 2. Make executable
 chmod +x apitool.sh
@@ -120,12 +120,12 @@ choco install jq
 
 ```bash
 # Option 1: Direct download
-curl -L https://github.com/yourusername/apitool/raw/main/apitool.sh -o apitool.sh
+curl -L https://github.com/aine1100/ApiTester/raw/main/apitool.sh -o apitool.sh
 chmod +x apitool.sh
 
 # Option 2: Clone repository
-git clone https://github.com/yourusername/apitool.git
-cd apitool
+git clone https://github.com/aine1100/ApiTester.git
+cd apiTester
 chmod +x apitool.sh
 
 # Option 3: Add to PATH (recommended)
@@ -373,8 +373,8 @@ powershell -c "./apitool.sh"
 We love contributions! Here's how to get involved:
 
 ### **🐛 Found a Bug?**
-1. Check [existing issues](https://github.com/yourusername/apitool/issues)
-2. Create a [new issue](https://github.com/yourusername/apitool/issues/new) with:
+1. Check [existing issues](https://github.com/aine1100/apiTester/issues)
+2. Create a [new issue](https://github.com/aine1100/apiTester/issues/new) with:
    - Your OS and bash version
    - Steps to reproduce
    - Expected vs actual behavior
@@ -388,7 +388,7 @@ We love contributions! Here's how to get involved:
 
 ### **🚀 Development Setup**
 ```bash
-git clone https://github.com/yourusername/apitool.git
+git clone https://github.com/aine1100/apiTester.git
 cd apitool
 
 # Make changes
@@ -444,5 +444,5 @@ If API Tool saved you time, please ⭐ **star this repo** and share it with your
 <div align="center">
 <strong>Made with 💻 and ☕ by developers, for developers</strong>
 
-[Report Bug](https://github.com/yourusername/apitool/issues) • [Request Feature](https://github.com/yourusername/apitool/issues) • [Contribute](https://github.com/yourusername/apitool/pulls) • [Star ⭐](https://github.com/yourusername/apitool)
+[Report Bug](https://github.com/aine1100/apiTester/issues) • [Request Feature](https://github.com/aine1100/apiTester/issues) • [Contribute](https://github.com/aine1100/apiTester/pulls) • [Star ⭐](https://github.com/aine1100/apiTester)
 </div>
